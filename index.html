@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#073b6f" />
+    <meta name="description" content="Unofficial IDX virtual trading and investor learning concept." />
+    <title>Bursara Sandbox — Virtual IDX Trading</title>
+    <script>
+      // Early global handler: surfaces any startup error (even bad imports)
+      // to the page instead of leaving a blank screen.
+      window.addEventListener('error', function (event) {
+        var root = document.getElementById('root');
+        if (!root || root.dataset.fatal) return;
+        root.dataset.fatal = '1';
+        root.innerHTML = '<div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#ffd6d8;font-family:system-ui,sans-serif;text-align:center;padding:24px"><h1 style="color:#fff;margin:0">Bursara Sandbox failed to start</h1><pre style="max-width:680px;white-space:pre-wrap;background:#0a1929;border:1px solid #25425f;color:#ff9aa2;padding:16px;border-radius:8px;font-size:12px;text-align:left">' + String((event.message || '') + '\n' + (event.filename || '') + ':' + (event.lineno || '')).replace(/</g, '&lt;') + '</pre></div>';
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

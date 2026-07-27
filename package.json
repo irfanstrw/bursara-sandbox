@@ -1,0 +1,41 @@
+{
+  "name": "bions-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c yellow,cyan \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "tsc -b && vite build && tsc -p tsconfig.server.json",
+    "start": "node dist-server/index.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "lightweight-charts": "5.0.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "recharts": "3.6.0",
+    "ws": "8.21.1",
+    "zustand": "5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/express": "5.0.3",
+    "@types/node": "24.13.2",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@types/ws": "8.18.1",
+    "@vitejs/plugin-react": "6.0.3",
+    "concurrently": "9.2.4",
+    "eslint": "10.6.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.3",
+    "globals": "17.7.0",
+    "tsx": "4.20.6",
+    "typescript": "6.0.2",
+    "typescript-eslint": "8.62.0",
+    "vite": "8.1.5"
+  }
+}

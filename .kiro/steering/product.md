@@ -6,8 +6,8 @@ inclusion: always
 
 Bursara Sandbox is an independent, fictional educational product concept for
 virtual stock trading. The name "Bursara" is invented for this sandbox and is
-deliberately NOT tied to any real brokerage (e.g. not BNI/BIONS). It must never
-be represented as an official product of any real securities firm.
+deliberately NOT tied to any real brokerage or securities firm. It must never
+be represented as an official product of any real company.
 
 ## Product goal
 
